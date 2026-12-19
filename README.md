@@ -1,18 +1,30 @@
-# fraude-analise-dados
-Portfólio de projetos de análise de dados aplicada à prevenção de fraude – SQL, Python, Pandas, Power BI
 # Portfólio de Análise de Dados em Fraude
 
-Este repositório documenta minha evolução como Analista de Dados focado em prevenção de fraude.  
-Aqui registro cada etapa de aprendizado e projetos práticos realizados.
+Este repositório registra minha evolução da prevenção a fraude para a análise de dados.
 
-## Estrutura
-- SQL/: queries e exemplos de análise
-- Python/: notebooks de análise de dados com Pandas
-- Visualizacao/: gráficos e dashboards
-- Projetos/: projetos práticos aplicados à fraude
+Aqui publico projetos práticos com dados sintéticos, sem informações reais ou sensíveis, ligados a alertas, regras, casos e operação.
 
 ## Método
-1. Estudo de cursos teóricos
-2. Aplicação prática do aprendizado
-3. Registro de insights e dashboards
-4. Evolução contínua e novos projetos
+
+1. Problema
+2. Dados utilizados
+3. Análise
+4. Resultado
+5. Próxima ação
+
+## Estrutura
+
+- `SQL/` — consultas e exemplos de análise
+- `Python/` — estudos e notebooks em evolução
+- `Visualizacao/` — gráficos e dashboards
+- `Projetos/` — projetos práticos aplicados à fraude
+
+## Ferramentas em estudo
+
+Excel · SQL · Python · Power BI
+
+## Próximo projeto
+
+**Alertas de fraude: regra eficiente ou ruído operacional?**
+
+Analisar, com dados sintéticos, quais regras geram mais alertas, quais confirmam mais fraude proporcionalmente e quais geram mais trabalho sem resultado.
